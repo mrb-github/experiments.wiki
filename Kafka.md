@@ -13,4 +13,4 @@ Ubuntu 18.04.3 LTS
 Release:	18.04
 Codename:	bionic
 
-_command: lsb_release -a _
+_command: lsb_release -a_
