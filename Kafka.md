@@ -16,8 +16,12 @@ Excerpts: I have 15 years of experience with multiple messaging systems, startin
 Steps:
 1. Downloaded the zip file from: https://www.apache.org/info/verification.html
 2. Started a separate Ec2 instance where I plan to host the Kafka broker
+3. unzip the file. This unzips in home dir: /home/ubuntu
+command: tar -xzf kafka_2.12-2.5.0.tgz
+4. Copy the directory to /usr/bin and make it executable and add it to PATH
 
-Problem:
+
+Problem:1
 ubuntu@ip-172-31-21-208:~$ gpg --import KEYS
 gpg: can't open 'KEYS': No such file or directory
 gpg: Total number processed: 0
@@ -27,8 +31,8 @@ ubuntu@ip-172-31-21-208:~$ sha256sum kafka_2.12-2.5.0.tgz
 4a857*******04baf  kafka_2.12-2.5.0.tgz
 ubuntu@ip-172-31-21-208: gpg --print-md SHA256 kafka_2.12-2.5.0.tgz 
 kafka_2.12-2.5.0.tgz: 4A857XXXXX4BAF
+Problem:2
+sh /usr/bin/kafka_2.12-2.5.0/config/zookeeper.properties 
+/usr/bin/kafka_2.12-2.5.0/bin/kafka-run-class.sh: line 315: exec: java: not found
 
-3. unzip the file. This unzips in home dir: /home/ubuntu
-command: tar -xzf kafka_2.12-2.5.0.tgz
-4. Copy the directory to /usr/bin and make it executable and add it to PATH
 
