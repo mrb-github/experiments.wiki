@@ -26,4 +26,4 @@ Solution: Resolved to checking the hash on the file
 ubuntu@ip-172-31-21-208:~$ sha256sum kafka_2.12-2.5.0.tgz 
 4a857*******04baf  kafka_2.12-2.5.0.tgz
 ubuntu@ip-172-31-21-208: gpg --print-md SHA256 kafka_2.12-2.5.0.tgz 
-kafka_2.12-2.5.0.tgz: 4A857****4BAF
+kafka_2.12-2.5.0.tgz: 4A857XXXXX4BAF
