@@ -31,8 +31,12 @@ ubuntu@ip-172-31-21-208:~$ sha256sum kafka_2.12-2.5.0.tgz
 4a857*******04baf  kafka_2.12-2.5.0.tgz
 ubuntu@ip-172-31-21-208: gpg --print-md SHA256 kafka_2.12-2.5.0.tgz 
 kafka_2.12-2.5.0.tgz: 4A857XXXXX4BAF
+
 Problem:2
 sh /usr/bin/kafka_2.12-2.5.0/config/zookeeper.properties 
 /usr/bin/kafka_2.12-2.5.0/bin/kafka-run-class.sh: line 315: exec: java: not found
-
+Solution: Install Java
+sudo apt-get update --fix-missing
+sudo apt install default-jre            
+java -version
 
