@@ -19,6 +19,11 @@ Steps:
 3. unzip the file. This unzips in home dir: /home/ubuntu
 command: tar -xzf kafka_2.12-2.5.0.tgz
 4. Copy the directory to /usr/bin and make it executable and add it to PATH
+5. Start zookeeper: zookeeper-server-start.sh -daemon /usr/bin/kafka_2.12-2.5.0/config/zookeeper.properties
+6. Edit the kafka-server-start.sh set start and Max memory to be used by JVM to 512MB instead of 1G as my free Ec2 Instance didn't have that much memory
+export KAFKA_HEAP_OPTS="-Xmx512M -Xms512M"
+#export KAFKA_HEAP_OPTS="-Xmx1G -Xms1G"
+7. Start kafka: kafka-server-start.sh -daemon /usr/bin/kafka_2.12-2.5.0/config/server.properties 
 
 
 Problem:1
