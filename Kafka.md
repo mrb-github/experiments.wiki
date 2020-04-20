@@ -27,3 +27,8 @@ ubuntu@ip-172-31-21-208:~$ sha256sum kafka_2.12-2.5.0.tgz
 4a857*******04baf  kafka_2.12-2.5.0.tgz
 ubuntu@ip-172-31-21-208: gpg --print-md SHA256 kafka_2.12-2.5.0.tgz 
 kafka_2.12-2.5.0.tgz: 4A857XXXXX4BAF
+
+3. unzip the file. This unzips in home dir: /home/ubuntu
+command: tar -xzf kafka_2.12-2.5.0.tgz
+4. Copy the directory to /usr/bin and make it executable and add it to PATH
+
