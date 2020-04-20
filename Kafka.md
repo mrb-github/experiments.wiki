@@ -17,3 +17,7 @@ Steps:
 1. Downloaded the zip file from: https://www.apache.org/info/verification.html
 2. Started a separate Ec2 instance where I plan to host the Kafka broker
 
+Problem:
+ubuntu@ip-172-31-21-208:~$ gpg --import KEYS
+gpg: can't open 'KEYS': No such file or directory
+gpg: Total number processed: 0
