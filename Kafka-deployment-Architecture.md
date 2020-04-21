@@ -2,7 +2,7 @@ Looking at the basic architecture reminded me of the SonicMQ configuration. We w
 
 The bane of any Java based server is the JVM itself. We had to constantly increase the XMS/XMX on the JVM to get more performance. The clustering and high availability with Kafka will be very similar. We had a clustered broker instance in each environment. Each topic structure was
 
-<Main Business Component>.<Sub Business Component>.Environment.Pub/Sub topic
+Main Business Component.Sub Business Component.Environment.Pub/Sub topic
 
 This segregation allowed a clean separation and any component deployed inadvertently in the wrong environment didn't affect other senders/listers.
 
