@@ -1,4 +1,4 @@
-Looking at the basic architecture reminded me of the SonicMQ configuration. We went through almost 6 months of evaluation before selecting SonicMQ.
+Looking at the basic architecture reminded me of the SonicMQ configuration. We went through almost 6 months of evaluation before selecting SonicMQ followed by deployment and maintenance over the next decade.
 
 The bane of any Java based server is the JVM itself. We had to constantly increase the XMS/XMX on the JVM to get more performance. The clustering and high availability with Kafka will be very similar. We had a clustered broker instance in each environment. Each topic structure was
 
