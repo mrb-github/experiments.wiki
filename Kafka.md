@@ -17,6 +17,7 @@ command: tar -xzf kafka_2.12-2.5.0.tgz
 export KAFKA_HEAP_OPTS="-Xmx512M -Xms512M"
 #export KAFKA_HEAP_OPTS="-Xmx1G -Xms1G"
 7. Start kafka: kafka-server-start.sh -daemon /usr/bin/kafka_2.12-2.5.0/config/server.properties 
+8. kafka port: 9902
 
 
 Problem:1
