@@ -20,6 +20,13 @@ export KAFKA_HEAP_OPTS="-Xmx512M -Xms512M"
 8. kafka port: 9902
 
 
+
+Sanity Check:
+1. kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic test --from-beginning
+2. kafka-console-producer.sh --topic test --broker-li"localhost:9092" 
+
+
+
 Problem:1
 ubuntu@ip-172-31-21-208:~$ gpg --import KEYS
 gpg: can't open 'KEYS': No such file or directory
