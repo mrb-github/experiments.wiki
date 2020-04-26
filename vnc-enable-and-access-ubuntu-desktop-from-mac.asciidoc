@@ -23,6 +23,8 @@ Verify:******
 8. $ sudo ufw allow 5901/tcp
 9. $ sudo ufw allow 5901:5910/tcp
 10. $ sudo  ufw enable [[ Extra step]]
+11. Allow inbound rules for port 5901 on the instance VPC on AWS
+12. Launch the vnc client on mac with ip:port
 
 
       
