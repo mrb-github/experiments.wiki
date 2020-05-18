@@ -1,0 +1,1 @@
+https://realpython.com/python-main-function/
